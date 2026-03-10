@@ -1,0 +1,14 @@
+{
+  "name": "ecommerce-product-research",
+  "version": "1.0.0",
+  "description": "Research product trends across Etsy, Shein, and Temu marketplaces",
+  "main": "src/pipeline.js",
+  "scripts": {
+    "start": "node src/pipeline.js"
+  },
+  "dependencies": {
+    "apify-client": "^2.9.0"
+  },
+  "author": "Jesse Eldridge <dev@junipr.io>",
+  "license": "MIT"
+}
